@@ -1,0 +1,1438 @@
+[
+ {
+  "id": "2023_reserva_A",
+  "titulo": "PEvAU 2023, reserva A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las proyecciones de la recta R y la proyección horizontal del punto O, se pide: 1. Dibujar las trazas del plano P sabiendo que R es una de sus rectas de máxima pendiente. 2. Determinar las proyecciones del cuadrado ABCD contenido en P, sabiendo que O es su centro y que el lado AB se encuentra en el plano horizontal de proyección. 3. Representar las proyecciones del hexaedro regular ABCDEFGH situado en el primer diedro de proyección. 4. Indicar la verdadera magnitud de la diagonal de cara del cubo.",
+  "resumen": "1. Dibujar las trazas del plano P sabiendo que R es una de sus rectas de máxima pendiente. 2. Determinar las proyecciones del cuadrado ABCD contenido en P, sabiendo que O es su centro y que el lado AB se encuentra en el plano horizontal de proyección. 3. Representar las proyecciones del hexaedro regular ABCDEFGH situado en el primer diedro de proyección. 4. Indicar la verdadera magnitud de la diagonal de cara del cubo.",
+  "temas": [
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "P: 0,670x + 0,385y + 1,000z ≈ 95,43",
+   "  Cortes con los ejes: P(142,34; 247,70; 95,43)",
+   "O(90; 52,2; 14,98)",
+   "Hexaedro ABCDEFGH:",
+   "  A(94,60; 83,08; -0,00)",
+   "  B(118,99; 40,62; -0,00)",
+   "  C(85,40; 21,32; 29,96)",
+   "  D(61,01; 63,78; 29,96)",
+   "  E(120,57; 98,01; 38,74)",
+   "  F(144,97; 55,55; 38,74)",
+   "  G(111,38; 36,24; 68,70)",
+   "  H(86,98; 78,70; 68,70)",
+   "Trazas de P: se cortan en la LT en x = 142,34",
+   "d(A, C) ≈ 69,26 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: A(94,60; 83,08; -0,00) – C(85,40; 21,32; 29,96)"
+  ],
+  "verificacion": "20/20",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano del que R es recta de máxima pendiente: trazas por las de R, la horizontal perpendicular a la planta de la recta",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Alzado de O: con la frontal de P que pasa por él",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "ABCD en P, de centro O: se abate P; la distancia de (O) a la traza es la apotema",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Hexaedro sobre la base ABCD",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Trazas del plano P",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la diagonal AC",
+    "img": "paso_6.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_6.svg"
+ },
+ {
+  "id": "2023_reserva_B",
+  "titulo": "PEvAU 2023, reserva B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las trazas del plano P y las proyecciones de los puntos A y B, se pide: 1. Representar las proyecciones del triángulo equilátero ABC contenido en un plano de perfil y en el primer diedro de proyección. 2. Dibujar las proyecciones del tetraedro regular ABCD. Elegir la solución en la que el vértice D se encuentra más cercano al borde izquierdo de la lámina. 3. Trazar las proyecciones de la sección que origina P en el poliedro, así como su verdadera magnitud. 4. ¿Qué tipo de plano es P?",
+  "resumen": "1. Representar las proyecciones del triángulo equilátero ABC contenido en un plano de perfil y en el primer diedro de proyección. 2. Dibujar las proyecciones del tetraedro regular ABCD. Elegir la solución en la que el vértice D se encuentra más cercano al borde izquierdo de la lámina. 3. Trazar las proyecciones de la sección que origina P en el poliedro, así como su verdadera magnitud. 4. ¿Qué tipo de plano es P?",
+  "temas": [
+   "Poliedros",
+   "Secciones",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "Tetraedro ABCD:",
+   "  A(123; 0; 44,9)",
+   "  B(123; 37,5; 8,7)",
+   "  C(123; 50,10; 59,28)",
+   "  D(80,44; 29,20; 37,63)",
+   "Sección por P: 1(97,00; 17,84; 40,46), 2(91,15; 31,29; 30,35), 3(101,58; 39,58; 48,38)",
+   "Verdadera magnitud de S (abatido): lados 1-2 ≈ 17,81, 2-3 ≈ 22,42, 3-1 ≈ 23,59 mm",
+   "Área de S ≈ 188,45 mm²",
+   "P: plano proyectante vertical, o de canto (perpendicular al PV)"
+  ],
+  "verificacion": "25/25",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano de perfil por A (perpendicular a la LT)",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Triángulo equilátero ABC sobre el lado AB en Pf: se abate el plano, se construye en verdadera magnitud y se desabate",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Tetraedro sobre la base ABC",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Sección de tetraedro por P: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Abatimiento de P sobre el PH alrededor de su traza horizontal",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la sección",
+    "img": "paso_6.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_6.svg"
+ },
+ {
+  "id": "2023_suplente_A",
+  "titulo": "PEvAU 2023, suplente A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas la traza horizontal y la traza vertical abatida sobre el plano horizontal de proyección de un plano P, así como el abatimiento de un punto O contenido en P, se pide: 1. Dibujar la traza vertical de P. 2. Representar las proyecciones del hexágono regular ABCDEF contenido en P, e inscrito en una circunferencia de centro O y radio 30 mm, de forma que dos de sus lados son horizontales. 3. Trazar las proyecciones de la pirámide regular de base ABCDEF y altura 80 mm, situada en el primer diedro de proyección. 4. Indicar la verdadera magnitud del radio de la circunferencia inscrita al hexágono ABCDEF.",
+  "resumen": "1. Dibujar la traza vertical de P. 2. Representar las proyecciones del hexágono regular ABCDEF contenido en P, e inscrito en una circunferencia de centro O y radio 30 mm, de forma que dos de sus lados son horizontales. 3. Trazar las proyecciones de la pirámide regular de base ABCDEF y altura 80 mm, situada en el primer diedro de proyección. 4. Indicar la verdadera magnitud del radio de la circunferencia inscrita al hexágono ABCDEF.",
+  "temas": [
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "P: −0,996x + 0,996y + 1,000z ≈ -73,38",
+   "  Cortes con los ejes: P(73,7; -73,7; -73,38)",
+   "O(147,70; 46,20; 27,67)",
+   "Piramide ABCDEFV:",
+   "  A(126,48; 24,99; 27,67)",
+   "  B(126,45; 46,23; 6,49)",
+   "  C(147,67; 67,45; 6,49)",
+   "  D(168,91; 67,42; 27,67)",
+   "  E(168,94; 46,17; 48,86)",
+   "  F(147,73; 24,96; 48,86)",
+   "  V(101,58; 92,32; 73,99)",
+   "d(O, lado) = 15√3 ≈ 25,98 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: O(147,70; 46,20; 27,67) – M(126,47; 35,61; 17,08)",
+   "Trazas de P: se cortan en la LT en x = 73,7"
+  ],
+  "verificacion": "24/24",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Traza vertical de P: un punto (V) de (P′) se lleva a la LT con la perpendicular a P y se levanta hasta que su distancia al vértice sea la misma",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Proyecciones de O: se desabate: perpendicular a la charnela por (O)",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Hexágono ABCDEF de centro O y radio 30 mm en P, con dos lados horizontales: se abate P, se dibuja en verdadera magnitud con un vértice en la horizontal de O y se desabate",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Piramide sobre la base ABCDEF con altura 80 mm (aristas perpendiculares al plano de la base)",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Recta del lado AB",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Radio de la circunferencia inscrita: distancia de O al lado AB",
+    "img": "paso_6.svg"
+   },
+   {
+    "texto": "Trazas de P: la vertical por la traza de una recta del plano",
+    "img": "paso_7.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_7.svg"
+ },
+ {
+  "id": "2023_suplente_B",
+  "titulo": "PEvAU 2023, suplente B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las proyecciones de la recta R (incompletas) y del segmento OA, se pide: 1. Dibujar las proyecciones de la esfera de centro O y radio OA. 2. Representar las trazas del plano proyectante vertical P que contiene a R. 3. Trazar las proyecciones de la sección que origina P en la esfera, así como su verdadera magnitud. 4. Hallar las proyecciones de los puntos de intersección X e Y de R con la esfera, completando las proyecciones de R con la indicación de partes vistas y ocultas. Se supondrá que la esfera es opaca. 5. Indicar qué forma tiene la verdadera magnitud de la sección que se obtiene en la esfera.",
+  "resumen": "1. Dibujar las proyecciones de la esfera de centro O y radio OA. 2. Representar las trazas del plano proyectante vertical P que contiene a R. 3. Trazar las proyecciones de la sección que origina P en la esfera, así como su verdadera magnitud. 4. Hallar las proyecciones de los puntos de intersección X e Y de R con la esfera, completando las proyecciones de R con la indicación de partes vistas y ocultas. Se supondrá que la esfera es opaca. 5. Indicar qué forma tiene la verdadera magnitud de la sección que se obtiene en la esfera.",
+  "temas": [
+   "Esfera",
+   "Intersecciones",
+   "Secciones",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "P: 947x + 624z = 469536/5",
+   "  Cortes con los ejes: P(99,16; ∞; 150,49)",
+   "Esfera de centro O y radio 32,42 mm",
+   "R entra y sale por X(52,25; 57,83; 71,20) y Y(79,17; 30,30; 30,34)",
+   "Sección de la esfera: circunferencia de centro C(66,09; 45,3; 50,19) y radio 28,11 mm (en las proyecciones, elipses)",
+   "Verdadera magnitud de la sección (abatida): 56,2 × 56,2 mm, área ≈ 2481 mm²",
+   "La sección de una esfera es siempre una circunferencia"
+  ],
+  "verificacion": "15/15",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano proyectante vertical P por R",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Esfera de centro O y radio OA",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Corte de R con el sólido: un plano proyectante por R lo corta en una sección, y donde R corta a la sección están X e Y",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Sección de esfera por P: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Abatimiento de P sobre el PH alrededor de su traza horizontal",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la sección",
+    "img": "paso_6.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_6.svg"
+ },
+ {
+  "id": "2023_titular_A",
+  "titulo": "PEvAU 2023, titular A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las proyecciones del punto O y la traza horizontal del plano P, paralelo a la línea de tierra, se pide: 1. Hallar las proyecciones de la circunferencia situada en el plano horizontal de proyección de centro O y tangente a la traza horizontal de P. 2. Representar las proyecciones del cono de revolución de base la circunferencia anterior y 70 mm de altura, situado en el primer diedro de proyección. 3. Dibujar la traza vertical de P sabiendo que dicho plano forma 45º con el plano horizontal de proyección y que su traza vertical se sitúa por encima de la línea de tierra. 4. Determinar las proyecciones de la sección que origina P en el cono. 5. ¿Qué tipo de cónica se obtiene en la sección plana?",
+  "resumen": "1. Hallar las proyecciones de la circunferencia situada en el plano horizontal de proyección de centro O y tangente a la traza horizontal de P. 2. Representar las proyecciones del cono de revolución de base la circunferencia anterior y 70 mm de altura, situado en el primer diedro de proyección. 3. Dibujar la traza vertical de P sabiendo que dicho plano forma 45º con el plano horizontal de proyección y que su traza vertical se sitúa por encima de la línea de tierra. 4. Determinar las proyecciones de la sección que origina P en el cono. 5. ¿Qué tipo de cónica se obtiene en la sección plana?",
+  "temas": [
+   "Cono",
+   "Planos",
+   "Secciones"
+  ],
+  "resultados": [
+   "P: y + z = 293/5",
+   "  Cortes con los ejes: P(∞; 58,6; 58,6)",
+   "Cono: centro de la base (69; 29,3; 0), radio 29,3, altura 70",
+   "Trazas de P (paralelas a la LT): P con alejamiento 58,6, P' con cota 58,6",
+   "Sección de cono por P: curva cerrada; cotas de 0,0 a 41,3 mm",
+   "Cónica: elipse"
+  ],
+  "verificacion": "10/10",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano P a 45º del PH: triángulo rectángulo con ese ángulo y el cateto perpendicular a la traza; el otro cateto es la altura de un punto de la otra traza",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Cono de altura 70 mm; el radio de la base es la distancia de o a la traza P",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Trazas de P: la vertical por la traza de una recta del plano",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Sección de cono por P: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_4.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_4.svg"
+ },
+ {
+  "id": "2023_titular_B",
+  "titulo": "PEvAU 2023, titular B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas la traza horizontal del plano P y la proyección vertical del punto O perteneciente a P, se pide: 1. Dibujar la traza vertical de P sabiendo que dicho plano forma 60º con el plano horizontal de proyección. Elegir la solución en la que las trazas vistas de P formen un ángulo agudo. 2. Hallar la proyección horizontal de O y las proyecciones de R, recta de máxima pendiente de P que contiene a O. 3. Representar las proyecciones del hexágono regular ABCDEF con centro en O, sabiendo que uno de sus vértices tiene cota nula y está contenido en R. 4. Trazar las proyecciones del prisma regular de base ABCDEF y altura 60 mm, situado en el primer diedro de proyección. 5. Indicar la verdadera magnitud del diámetro de la circunferencia circunscrita al hexágono ABCDEF.",
+  "resumen": "1. Dibujar la traza vertical de P sabiendo que dicho plano forma 60º con el plano horizontal de proyección. Elegir la solución en la que las trazas vistas de P formen un ángulo agudo. 2. Hallar la proyección horizontal de O y las proyecciones de R, recta de máxima pendiente de P que contiene a O. 3. Representar las proyecciones del hexágono regular ABCDEF con centro en O, sabiendo que uno de sus vértices tiene cota nula y está contenido en R. 4. Trazar las proyecciones del prisma regular de base ABCDEF y altura 60 mm, situado en el primer diedro de proyección. 5. Indicar la verdadera magnitud del diámetro de la circunferencia circunscrita al hexágono ABCDEF.",
+  "temas": [
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "P: −0,711x + 1,000y + 0,708z ≈ -40,81",
+   "  Cortes con los ejes: P(57,38; -40,81; -57,60)",
+   "O(118,6; 25,19; 25,9)",
+   "Prisma ABCDEFGHIJKL:",
+   "  A(109,93; 37,37; 0)",
+   "  B(93,16; 16,27; 12,95)",
+   "  C(101,83; 4,09; 38,85)",
+   "  D(127,27; 13,00; 51,8)",
+   "  E(144,04; 34,11; 38,85)",
+   "  F(135,37; 46,29; 12,95)",
+   "  G(79,82; 79,72; 30,00)",
+   "  H(63,05; 58,62; 42,95)",
+   "  I(71,71; 46,43; 68,85)",
+   "  J(97,15; 55,35; 81,80)",
+   "  K(113,93; 76,45; 68,85)",
+   "  L(105,26; 88,64; 42,95)",
+   "R: traza horizontal H(109,93; 37,37; 0), traza vertical V(136,51; 0; 79,44)",
+   "d(A, D) ≈ 59,81 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: A(109,93; 37,37; 0) – D(127,27; 13,00; 51,8)",
+   "Trazas de P: se cortan en la LT en x = 57,38"
+  ],
+  "verificacion": "34/34",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano P a 60º del PH: triángulo rectángulo con ese ángulo y el cateto perpendicular a la traza; el otro cateto es la altura de un punto de la otra traza",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Planta de O: con la horizontal de P que pasa por él",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "ABCDEF en P, de centro O: se abate P; el vértice de cota nula está donde la recta de máxima pendiente por O corta a la traza",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Prisma sobre la base ABCDEF con altura 60 mm (aristas perpendiculares al plano de la base)",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "R: su planta es perpendicular a la traza horizontal de P por o",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Diámetro de la circunferencia circunscrita: AD",
+    "img": "paso_6.svg"
+   },
+   {
+    "texto": "Trazas de P: la vertical por la traza de una recta del plano",
+    "img": "paso_7.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_7.svg"
+ },
+ {
+  "id": "2024_reserva_A",
+  "titulo": "PEvAU 2024, reserva A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas la traza horizontal del plano P y las proyecciones del punto O contenido en P, se pide: 1. Dibujar la traza vertical de P. 2. Trazar las proyecciones del hexágono regular ABCDEF contenido en P e inscrito en una circunferencia de centro O y radio 35 mm, con dos lados horizontales. 3. Representar las proyecciones de la pirámide regular de base ABCDEF y vértice situado en el plano horizontal de proyección. 4. Indicar la verdadera magnitud de la altura de la pirámide.",
+  "resumen": "1. Dibujar la traza vertical de P. 2. Trazar las proyecciones del hexágono regular ABCDEF contenido en P e inscrito en una circunferencia de centro O y radio 35 mm, con dos lados horizontales. 3. Representar las proyecciones de la pirámide regular de base ABCDEF y vértice situado en el plano horizontal de proyección. 4. Indicar la verdadera magnitud de la altura de la pirámide.",
+  "temas": [
+   "Distancias",
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "Piramide ABCDEFV:",
+   "  A(54,53; 69,23; 40,9)",
+   "  B(50,89; 43,90; 64,78)",
+   "  C(72,75; 16,57; 64,78)",
+   "  D(98,27; 14,57; 40,9)",
+   "  E(101,91; 39,90; 17,02)",
+   "  F(80,05; 67,23; 17,02)",
+   "  V(35,57; 9,23; 0)",
+   "Trazas de P: se cortan en la LT en x = 150,9",
+   "d(V, P) ≈ 66,39 mm (verdadera magnitud, calculada)",
+   "Pie de la perpendicular: M(76,4; 41,9; 40,9)"
+  ],
+  "verificacion": "22/22",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Hexágono ABCDEF de centro O y radio 35 mm en P, con dos lados horizontales: se abate P, se dibuja en verdadera magnitud con un vértice en la horizontal de O y se desabate",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Pirámide recta de base ABCDEF con el vértice en el PH: la perpendicular a la base por su centro corta al PH en el vértice V",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Trazas de P: la vertical por la traza de una recta del plano",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Altura: distancia de V al plano de la base",
+    "img": "paso_4.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_4.svg"
+ },
+ {
+  "id": "2024_reserva_B",
+  "titulo": "PEvAU 2024, reserva B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas la traza vertical del plano P y la proyección vertical del punto O contenido en P, se pide: 1. Dibujar la traza horizontal de P sabiendo que dicho plano forma 45º con el plano vertical de proyección. Elegir la solución en la que las trazas de P formen un ángulo agudo en el primer diedro. 2. Obtener la proyección horizontal de O. 3. Determinar las proyecciones del pentágono regular ABCDE contenido en P, de centro O, sabiendo que uno de sus vértices tiene cota nula y que el lado opuesto es horizontal. 4. Representar las proyecciones de la pirámide regular de base ABCDE y altura 85 mm, situada en el primer diedro de proyección. 5. Indicar la verdadera magnitud de las aristas laterales de la pirámide.",
+  "resumen": "1. Dibujar la traza horizontal de P sabiendo que dicho plano forma 45º con el plano vertical de proyección. Elegir la solución en la que las trazas de P formen un ángulo agudo en el primer diedro. 2. Obtener la proyección horizontal de O. 3. Determinar las proyecciones del pentágono regular ABCDE contenido en P, de centro O, sabiendo que uno de sus vértices tiene cota nula y que el lado opuesto es horizontal. 4. Representar las proyecciones de la pirámide regular de base ABCDE y altura 85 mm, situada en el primer diedro de proyección. 5. Indicar la verdadera magnitud de las aristas laterales de la pirámide.",
+  "temas": [
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "P: −0,708x + 1,000y + 0,706z ≈ -37,24",
+   "  Cortes con los ejes: P(52,6; -37,24; -52,74)",
+   "O(118,4; 26,11; 29)",
+   "Piramide ABCDEV:",
+   "  A(108,74; 39,75; 0)",
+   "  B(89,44; 11,93; 20,04)",
+   "  C(110,16; 3,71; 52,46)",
+   "  D(142,27; 26,44; 52,46)",
+   "  E(141,40; 48,72; 20,04)",
+   "  V(75,84; 86,21; 71,44)",
+   "Trazas de P: se cortan en la LT en x = 52,6",
+   "d(A, V) ≈ 91,35 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: A(108,74; 39,75; 0) – V(75,84; 86,21; 71,44)"
+  ],
+  "verificacion": "19/19",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano P a 45º del PV: triángulo rectángulo con ese ángulo y el cateto perpendicular a la traza; el otro cateto es la altura de un punto de la otra traza",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Planta de O: con la horizontal de P que pasa por él",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "ABCDE en P, de centro O: se abate P; el vértice de cota nula está donde la recta de máxima pendiente por O corta a la traza",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Piramide sobre la base ABCDE con altura 85 mm (aristas perpendiculares al plano de la base)",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Trazas de P: la horizontal por la traza de una recta del plano",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la arista AV",
+    "img": "paso_6.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_6.svg"
+ },
+ {
+  "id": "2024_suplente_A",
+  "titulo": "PEvAU 2024, suplente A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las proyecciones de los puntos A y B, se pide: 1. Dibujar las trazas del plano P sabiendo que forma 45º con el plano horizontal de proyección y contiene a los puntos A y B. Elegir la solución en la que las trazas de P formen un ángulo agudo en el primer diedro. 2. Representar las proyecciones del triángulo equilátero ABC contenido en P y en el primer diedro de proyección. 3. Trazar las proyecciones del tetraedro regular ABCD situado en el primer diedro de proyección. 4. Indicar la verdadera magnitud de la altura del tetraedro.",
+  "resumen": "1. Dibujar las trazas del plano P sabiendo que forma 45º con el plano horizontal de proyección y contiene a los puntos A y B. Elegir la solución en la que las trazas de P formen un ángulo agudo en el primer diedro. 2. Representar las proyecciones del triángulo equilátero ABC contenido en P y en el primer diedro de proyección. 3. Trazar las proyecciones del tetraedro regular ABCD situado en el primer diedro de proyección. 4. Indicar la verdadera magnitud de la altura del tetraedro.",
+  "temas": [
+   "Distancias",
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "P: 0,541x + 0,841y + 1,000z ≈ 89,56",
+   "  Cortes con los ejes: P(165,48; 106,51; 89,56)",
+   "Tetraedro ABCD:",
+   "  A(67,6; 63; 0)",
+   "  B(122,6; 27,6; 0)",
+   "  C(73,42; 11,62; 40,05)",
+   "  D(108,31; 65,83; 51,11)",
+   "Trazas de P: se cortan en la LT en x = 165,48",
+   "d(D, P) ≈ 53,41 mm (verdadera magnitud, calculada)",
+   "Pie de la perpendicular: M(87,87; 34,07; 13,35)"
+  ],
+  "verificacion": "20/20",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Recta del segmento AB",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Plano P que contiene a rAB y forma 45º con el PH: cono de revolución de eje perpendicular al PH y generatrices a 45º; el plano es tangente al cono",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Triángulo equilátero ABC sobre el lado AB en P: se abate el plano, se construye en verdadera magnitud y se desabate",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Tetraedro sobre la base ABC",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Trazas del plano P",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Altura: distancia de D al plano de la base",
+    "img": "paso_6.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_6.svg"
+ },
+ {
+  "id": "2024_suplente_B",
+  "titulo": "PEvAU 2024, suplente B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las proyecciones de los puntos E y F, se pide: 1. Dibujar las proyecciones del octaedro regular ABCDEF sabiendo que el segmento EF es una de sus diagonales y que su vértice A se sitúa en el plano vertical de proyección lo más a la izquierda posible. 2. Obtener las proyecciones del centro del poliedro. 3. Determinar las proyecciones de la sección que produce en el octaedro el plano que contiene a su centro y a la línea de tierra. 4. Indicar la verdadera magnitud de la arista del octaedro.",
+  "resumen": "1. Dibujar las proyecciones del octaedro regular ABCDEF sabiendo que el segmento EF es una de sus diagonales y que su vértice A se sitúa en el plano vertical de proyección lo más a la izquierda posible. 2. Obtener las proyecciones del centro del poliedro. 3. Determinar las proyecciones de la sección que produce en el octaedro el plano que contiene a su centro y a la línea de tierra. 4. Indicar la verdadera magnitud de la arista del octaedro.",
+  "temas": [
+   "Poliedros",
+   "Secciones"
+  ],
+  "resultados": [
+   "Octaedro ABCDFE:",
+   "  A(47,15; 0; 39,95)",
+   "  B(103,1; 7,85; 39,95)",
+   "  C(95,25; 63,8; 39,95)",
+   "  D(39,3; 55,95; 39,95)",
+   "  F(71,2; 31,9; 79,9)",
+   "  E(71,2; 31,9; 0)",
+   "O(71,2; 31,9; 39,95)",
+   "Q: −799y + 638z = 0",
+   "Sección por Q: 1(53,01; 45,61; 57,12), 2(83,22; 47,85; 59,92), 3(99,73; 31,9; 39,95), 4(89,39; 18,19; 22,78), 5(59,18; 15,95; 19,98), 6(42,67; 31,9; 39,95)",
+   "d(A, E) ≈ 56,50 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: A(47,15; 0; 39,95) – E(71,2; 31,9; 0)"
+  ],
+  "verificacion": "19/19",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Octaedro de diagonal EF: el cuadrado central ABCD está en el plano perpendicular a EF por su punto medio, con A en el PV",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Centro del octaedro: punto medio de EF",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Plano que contiene a la LT y al centro O: sus trazas coinciden con la LT",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Sección de octaedro por Q: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la arista AE",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_5.svg"
+ },
+ {
+  "id": "2024_titular_A",
+  "titulo": "PEvAU 2024, titular A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las proyecciones incompletas de la recta de punta R, del punto O y las trazas del plano P, se pide: 1. Representar las proyecciones de la esfera de centro O tangente a P. Se dibujarán las proyecciones del punto de tangencia T de la esfera con el plano. 2. Determinar las trazas del plano Q paralelo a P, sabiendo que corta a la esfera y que la verdadera magnitud de la distancia entre los planos P y Q es 50 mm. 3. Trazar las proyecciones de la sección que origina Q en la esfera, así como su verdadera magnitud. 4. Hallar las proyecciones de los puntos de intersección X e Y de R con la esfera, completando las proyecciones de R con la indicación de partes vistas y ocultas. Se supondrá que la esfera es opaca. 5. Indicar la verdadera magnitud de la distancia entre R y T.",
+  "resumen": "1. Representar las proyecciones de la esfera de centro O tangente a P. Se dibujarán las proyecciones del punto de tangencia T de la esfera con el plano. 2. Determinar las trazas del plano Q paralelo a P, sabiendo que corta a la esfera y que la verdadera magnitud de la distancia entre los planos P y Q es 50 mm. 3. Trazar las proyecciones de la sección que origina Q en la esfera, así como su verdadera magnitud. 4. Hallar las proyecciones de los puntos de intersección X e Y de R con la esfera, completando las proyecciones de R con la indicación de partes vistas y ocultas. Se supondrá que la esfera es opaca. 5. Indicar la verdadera magnitud de la distancia entre R y T.",
+  "temas": [
+   "Esfera",
+   "Intersecciones",
+   "Planos",
+   "Secciones",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "Esfera de centro O y radio 35,19 mm; punto de tangencia T(94,92; 56,7; 79,08)",
+   "Q: 1,000x − 0,577z ≈ 107,02",
+   "  Cortes con los ejes: Q(107,02; ∞; -185,54)",
+   "R entra y sale por X(113,2; 36,62; 87,7) y Y(113,2; 76,78; 87,7)",
+   "d(T, R) ≈ 20,21 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: T(94,92; 56,7; 79,08) – M(113,2; 56,7; 87,7)",
+   "Trazas de Q: se cortan en la LT en x = 107,02",
+   "Sección de la esfera: circunferencia de centro C(138,23; 56,7; 54,10) y radio 31,92 mm (en las proyecciones, elipses)",
+   "Verdadera magnitud de la sección (abatida): 63,8 × 63,8 mm, área ≈ 3200 mm²"
+  ],
+  "verificacion": "25/25",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Esfera de centro O tangente a P: el radio es la distancia de O a P (perpendicular por el centro y su pie, el punto de tangencia T)",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Plano Q paralelo a P a 50 mm, hacia el lado de la esfera: la distancia se lleva sobre una perpendicular y las trazas son paralelas",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Corte de R con el sólido: un plano proyectante por R lo corta en una sección, y donde R corta a la sección están X e Y",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Distancia del punto de tangencia T a R",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Trazas del plano Q",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Sección de esfera por Q: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_6.svg"
+   },
+   {
+    "texto": "Abatimiento de Q sobre el PH alrededor de su traza horizontal",
+    "img": "paso_7.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la sección",
+    "img": "paso_8.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_8.svg"
+ },
+ {
+  "id": "2024_titular_B",
+  "titulo": "PEvAU 2024, titular B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas la traza horizontal del plano P y las proyecciones horizontales de los puntos A y B, se pide: 1. Obtener las proyecciones del cuadrado ABCD contenido en P sabiendo que el lado CD se encuentra en el plano horizontal de proyección. 2. Dibujar la traza vertical de P. 3. Representar las proyecciones del hexaedro regular ABCDEFGH situado en el primer diedro de proyección. 4. Indicar la verdadera magnitud de la diagonal de cara del cubo.",
+  "resumen": "1. Obtener las proyecciones del cuadrado ABCD contenido en P sabiendo que el lado CD se encuentra en el plano horizontal de proyección. 2. Dibujar la traza vertical de P. 3. Representar las proyecciones del hexaedro regular ABCDEFGH situado en el primer diedro de proyección. 4. Indicar la verdadera magnitud de la diagonal de cara del cubo.",
+  "temas": [
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "P: 1,000x − 0,998y − 0,812z ≈ 81,20",
+   "  Cortes con los ejes: P(81,2; -81,39; -99,96)",
+   "Hexaedro ABCDEFGH:",
+   "  A(130,47; 21,13; 34,69)",
+   "  B(158,73; 49,47; 34,69)",
+   "  C(144,61; 63,56; 0)",
+   "  D(116,34; 35,22; 0)",
+   "  E(105,91; 45,64; 54,65)",
+   "  F(134,17; 73,97; 54,65)",
+   "  G(120,05; 88,06; 19,95)",
+   "  H(91,78; 59,73; 19,95)",
+   "Trazas de P: se cortan en la LT en x = 81,2",
+   "d(A, C) ≈ 56,60 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: A(130,47; 21,13; 34,69) – C(144,61; 63,56; 0)"
+  ],
+  "verificacion": "12/12",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "AB es paralelo a P, así que se ve en su tamaño. Con esa longitud y la distancia entre las plantas de los dos lados, un triángulo rectángulo da la pendiente del plano",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Cuadrado ABCD en P, con CD en la traza horizontal",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Hexaedro sobre la base ABCD",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Trazas de P: la vertical por la traza de una recta del plano",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la diagonal AC",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_5.svg"
+ },
+ {
+  "id": "2025_suplente1_A",
+  "titulo": "PEvAU 2025, suplente 1 A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dada la proyección horizontal del segmento AD contenido en el plano horizontal de proyección y las proyecciones incompletas de la recta R, se pide: 1. Dibujar las proyecciones del cuadrado ABCD contenido en el plano horizontal de proyección y en el primer diedro. 2. Trazar las proyecciones de la pirámide regular de base ABCD y 84 mm de altura, situada en el primer diedro de proyección. 3. Hallar las proyecciones de los puntos de intersección X e Y de R con la pirámide, completando las proyecciones de R con indicación de partes vistas y ocultas. Se supondrá que la pirámide es opaca.",
+  "resumen": "1. Dibujar las proyecciones del cuadrado ABCD contenido en el plano horizontal de proyección y en el primer diedro. 2. Trazar las proyecciones de la pirámide regular de base ABCD y 84 mm de altura, situada en el primer diedro de proyección. 3. Hallar las proyecciones de los puntos de intersección X e Y de R con la pirámide, completando las proyecciones de R con indicación de partes vistas y ocultas. Se supondrá que la pirámide es opaca.",
+  "temas": [
+   "Intersecciones",
+   "Poliedros"
+  ],
+  "resultados": [
+   "Piramide DABCV:",
+   "  D(64,8; 26; 0)",
+   "  A(118,6; 0; 0)",
+   "  B(144,6; 53,8; 0)",
+   "  C(90,8; 79,8; 0)",
+   "  V(104,7; 39,9; 84)",
+   "R entra y sale por X(88,02; 58,16; 19,43) y Y(120,91; 30,34; 31,26)"
+  ],
+  "verificacion": "14/14",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Cuadrado ABCD sobre el lado DA en PH: se abate el plano, se construye en verdadera magnitud y se desabate",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Piramide sobre la base ABCD con altura 84 mm (aristas perpendiculares al plano de la base)",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Corte de R con el sólido: un plano proyectante por R lo corta en una sección, y donde R corta a la sección están X e Y",
+    "img": "paso_3.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_3.svg"
+ },
+ {
+  "id": "2025_titular_A",
+  "titulo": "PEvAU 2025, titular A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las proyecciones horizontales del cuadrado ABCD, de la recta R y de su traza horizontal H, se pide: 1. Dibujar las proyecciones del octaedro regular ABCDEF situado en el primer diedro de proyección, sabiendo que su diagonal EF es perpendicular al plano horizontal de proyección y el punto E tiene cota cero. 2. Determinar la proyección vertical de R sabiendo que forma 30º con el plano horizontal de proyección. 3. Representar la recta S paralela a R y que pasa por el punto medio de la diagonal EF.",
+  "resumen": "1. Dibujar las proyecciones del octaedro regular ABCDEF situado en el primer diedro de proyección, sabiendo que su diagonal EF es perpendicular al plano horizontal de proyección y el punto E tiene cota cero. 2. Determinar la proyección vertical de R sabiendo que forma 30º con el plano horizontal de proyección. 3. Representar la recta S paralela a R y que pasa por el punto medio de la diagonal EF.",
+  "temas": [
+   "Poliedros",
+   "Rectas"
+  ],
+  "resultados": [
+   "Octaedro ABCDEF:",
+   "  A(92,65; 10,65; 38,83)",
+   "  B(104,15; 64,35; 38,83)",
+   "  C(50,45; 75,85; 38,83)",
+   "  D(38,95; 22,15; 38,83)",
+   "  E(71,55; 43,25; 0)",
+   "  F(71,55; 43,25; 77,67)",
+   "R: traza horizontal H(118,8; 44,4; 0), traza vertical V(168,22; 0; 38,36)",
+   "M(71,55; 43,25; 38,83)",
+   "S: traza horizontal H(21,52; 88,20; 0), traza vertical V(119,69; 0; 76,20)"
+  ],
+  "verificacion": "6/6",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Octaedro con EF vertical: ABCD es horizontal y se ve en su tamaño; su diagonal mide lo mismo que EF, así que está a media diagonal de altura",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Alzado de R: triángulo rectángulo con la planta como cateto y 30º en la traza",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Punto medio de EF",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Recta S por M, paralela a R",
+    "img": "paso_4.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_4.svg"
+ },
+ {
+  "id": "2025_suplente1_B",
+  "titulo": "PEvAU 2025, suplente 1 B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dada la proyección horizontal de una pirámide regular de base hexagonal apoyada en el plano horizontal de proyección, se pide: 1. Representar la proyección vertical de la pirámide, sabiendo que tiene una altura de 70 mm y que está situada en el primer diedro de proyección. 2. Dibujar las proyecciones de la sección que origina en la pirámide el plano P, que contiene a la línea de tierra y pasa por el punto medio de la altura del poliedro.",
+  "resumen": "1. Representar la proyección vertical de la pirámide, sabiendo que tiene una altura de 70 mm y que está situada en el primer diedro de proyección. 2. Dibujar las proyecciones de la sección que origina en la pirámide el plano P, que contiene a la línea de tierra y pasa por el punto medio de la altura del poliedro.",
+  "temas": [
+   "Poliedros",
+   "Secciones"
+  ],
+  "resultados": [
+   "Piramide ABCDEFV:",
+   "  A(66,8; 0; 0)",
+   "  B(96,00; 18,04; 0)",
+   "  C(94,98; 52,35; 0)",
+   "  D(64,76; 68,62; 0)",
+   "  E(35,56; 50,58; 0)",
+   "  F(36,58; 16,27; 0)",
+   "  V(65,78; 34,31; 70)",
+   "M(65,78; 34,31; 35)",
+   "P: −3500y + 3431z = 0",
+   "Sección por P: 1(66,8; 0; 0), 2(85,59; 23,65; 24,12), 3(77,34; 41,45; 42,29), 4(65,44; 45,75; 46,67), 5(53,56; 40,89; 41,71), 6(45,97; 22,07; 22,52)"
+  ],
+  "verificacion": "18/18",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Base de la pirámide, en el PH: se ve en su tamaño en la planta",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Piramide sobre la base base con altura 70 mm (aristas perpendiculares al plano de la base)",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Punto medio de la altura",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Plano P por la LT y M: sus trazas están en la LT",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Sección de piramide por P: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_5.svg"
+ },
+ {
+  "id": "2025_suplente2_A",
+  "titulo": "PEvAU 2025, suplente 2 A",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas las trazas del plano P y la proyección horizontal de la diagonal AC de un cuadrado ABCD contenido en el plano horizontal de proyección, se pide: 1. Representar las proyecciones del hexaedro regular ABCDEFGH situado en el primer diedro de proyección. 2. Hallar las proyecciones de la sección que origina P en el hexaedro, así como su verdadera magnitud. 3. ¿Cómo se denomina el tipo de plano P?",
+  "resumen": "1. Representar las proyecciones del hexaedro regular ABCDEFGH situado en el primer diedro de proyección. 2. Hallar las proyecciones de la sección que origina P en el hexaedro, así como su verdadera magnitud. 3. ¿Cómo se denomina el tipo de plano P?",
+  "temas": [
+   "Poliedros",
+   "Secciones",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "Hexaedro ABCDEFGH:",
+   "  A(39,2; 25,8; 0)",
+   "  B(87,6; 12,8; 0)",
+   "  C(100,6; 61,2; 0)",
+   "  D(52,2; 74,2; 0)",
+   "  E(39,2; 25,8; 50,12)",
+   "  F(87,6; 12,8; 50,12)",
+   "  G(100,6; 61,2; 50,12)",
+   "  H(52,2; 74,2; 50,12)",
+   "Sección por P: 1(45,41; 24,13; 50,12), 2(87,6; 12,8; 11,66), 3(100,4; 60,46; 0), 4(100,4; 61,25; 0), 5(52,2; 74,2; 43,92), 6(45,41; 48,91; 50,12)",
+   "Verdadera magnitud de S (abatido): lados 1-2 ≈ 58,20, 2-3 ≈ 50,70, 3-4 ≈ 0,80, 4-5 ≈ 66,48, 5-6 ≈ 26,91, 6-1 ≈ 24,77 mm",
+   "Área de S ≈ 3293,89 mm²",
+   "P: plano proyectante vertical, o de canto (perpendicular al PV)"
+  ],
+  "verificacion": "36/36",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Cuadrado ABCD de diagonal AC en el PH: centro en el punto medio de AC y los otros vértices a la misma distancia, girados",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Hexaedro sobre la base ABCD",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Sección de cubo por P: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Abatimiento de P sobre el PH alrededor de su traza horizontal",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la sección",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_5.svg"
+ },
+ {
+  "id": "2025_suplente2_B",
+  "titulo": "PEvAU 2025, suplente 2 B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dadas la traza horizontal y la traza vertical abatida sobre el plano horizontal de proyección de un plano P, así como las proyecciones verticales de los puntos A y O contenidos en P, se pide: 1. Dibujar la traza vertical de P. 2. Determinar las proyecciones horizontales de A y O. 3. Representar las proyecciones del hexágono regular ABCDEF contenido en P, sabiendo que O es su centro.",
+  "resumen": "1. Dibujar la traza vertical de P. 2. Determinar las proyecciones horizontales de A y O. 3. Representar las proyecciones del hexágono regular ABCDEF contenido en P, sabiendo que O es su centro.",
+  "temas": [
+   "Planos"
+  ],
+  "resultados": [
+   "P: −0,842x + 0,910y + 1,000z ≈ -55,80",
+   "  Cortes con los ejes: P(66,31; -61,32; -55,80)",
+   "A(136,2; 64,63; 0)",
+   "O(147,8; 41,62; 30,7)",
+   "Polígono ABCDEF: ABCDEF",
+   "Trazas de P: se cortan en la LT en x = 66,31"
+  ],
+  "verificacion": "19/19",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Traza vertical de P: un punto (V) de (P′) se lleva a la LT con la perpendicular a P y se levanta hasta que su distancia al vértice sea la misma",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Planta de A: con la horizontal de P que pasa por él",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Planta de O: con la horizontal de P que pasa por él",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "ABCDEF en P, de centro O y vértice A: se abate P, se dibuja en verdadera magnitud y se desabate",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Trazas de P: la vertical por la traza de una recta del plano",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_5.svg"
+ },
+ {
+  "id": "2025_titular_B",
+  "titulo": "PEvAU 2025, titular B",
+  "origen": "Examen de Dibujo Técnico II, Andalucía",
+  "enunciado": "Dada la proyección horizontal del segmento AB y las trazas del plano P, se pide: 1. Dibujar las proyecciones del tetraedro regular ABCD situado en el primer diedro de proyección, sabiendo que la cara ABC está contenida en el plano horizontal de proyección. 2. Trazar las proyecciones de la sección que origina P en el poliedro, así como su verdadera magnitud.",
+  "resumen": "1. Dibujar las proyecciones del tetraedro regular ABCD situado en el primer diedro de proyección, sabiendo que la cara ABC está contenida en el plano horizontal de proyección. 2. Trazar las proyecciones de la sección que origina P en el poliedro, así como su verdadera magnitud.",
+  "temas": [
+   "Poliedros",
+   "Secciones",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "Tetraedro ABCD:",
+   "  A(55,4; 18,6; 0)",
+   "  B(127,2; 39,6; 0)",
+   "  C(73,11; 91,28; 0)",
+   "  D(85,24; 49,83; 61,08)",
+   "Sección por P: 1(76,47; 79,80; 16,91), 2(66,19; 29,90; 22,10), 3(110; 34,57; 0), 4(110; 56,03; 0)",
+   "Verdadera magnitud de S (abatido): lados 1-2 ≈ 51,22, 2-3 ≈ 49,29, 3-4 ≈ 21,47, 4-1 ≈ 44,44 mm",
+   "Área de S ≈ 1600,44 mm²"
+  ],
+  "verificacion": "27/27",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Triángulo equilátero ABC sobre el lado AB en PH: se abate el plano, se construye en verdadera magnitud y se desabate",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Tetraedro sobre la base ABC",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Sección de tetraedro por P: cada arista (o generatriz) con su plano proyectante cortado por el plano secante",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Abatimiento de P sobre el PH alrededor de su traza horizontal",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la sección",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": "examen.png",
+  "miniatura": "paso_5.svg"
+ },
+ {
+  "id": "ejemplo_01",
+  "titulo": "Plano paralelo a la LT que contiene a una recta",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "Dadas las proyecciones del segmento AB, A(40; 30; 10) y B(100; 15; 40), se pide: 1) dibujar las trazas del plano P, paralelo a la línea de tierra, que contiene al segmento AB; 2) hallar las trazas H y V de la recta r que contiene a AB.",
+  "resumen": "1) dibujar las trazas del plano P, paralelo a la línea de tierra, que contiene al segmento AB; 2) hallar las trazas H y V de la recta r que contiene a AB.",
+  "temas": [
+   "Planos"
+  ],
+  "resultados": [
+   "P: 2y + z = 70",
+   "  Cortes con los ejes: P(∞; 35; 70)",
+   "Trazas de P (paralelas a la LT): P con alejamiento 35, P' con cota 70",
+   "Trazas de r: H(20; 35; 0)  ·  V(160; 0; 70)"
+  ],
+  "verificacion": "12/12",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano que contiene a r y es paralelo a la LT",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Trazas recta",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Trazas plano",
+    "img": "paso_3.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_3.svg"
+ },
+ {
+  "id": "ejemplo_02",
+  "titulo": "Intersección de dos planos y de recta con plano",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "Dados los planos P y Q por sus trazas y la recta r definida por A(50; 35; 10) y B(150; 10; 45), se pide: 1) la recta s intersección de P y Q; 2) el punto I en que r corta a P.",
+  "resumen": "1) la recta s intersección de P y Q; 2) el punto I en que r corta a P.",
+  "temas": [
+   "Intersecciones"
+  ],
+  "resultados": [
+   "s: traza horizontal H(120; 40; 0), traza vertical V(118,18; 0; 49,09)",
+   "I(133,78; 14,05; 39,32)"
+  ],
+  "verificacion": "12/12",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Recta común a P y Q (une los puntos de corte de sus trazas)",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Plano proyectante por r, su corte con P y el punto donde esa recta corta a r",
+    "img": "paso_2.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_2.svg"
+ },
+ {
+  "id": "ejemplo_03",
+  "titulo": "Distancia de un punto a un plano",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "Dado el plano P por sus trazas y el punto A(110; 40; 45), hallar las proyecciones del pie M de la perpendicular trazada desde A a P y la distancia de A a P, obteniendo su verdadera magnitud mediante un giro de eje vertical.",
+  "resumen": "Dado el plano P por sus trazas y el punto A(110; 40; 45), hallar las proyecciones del pie M de la perpendicular trazada desde A a P y la distancia de A a P, obteniendo su verdadera magnitud mediante un giro de eje vertical.",
+  "temas": [
+   "Distancias",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "d(A, P) ≈ 20,82 mm (verdadera magnitud, calculada)",
+   "Pie de la perpendicular: M(118,25; 23,49; 35,37)",
+   "VM(AM) ≈ 20,82 mm, por giro de eje vertical por A (se ve en la proyección vertical: a–m1')",
+   "Ángulo de AM con el PH: 27,55°"
+  ],
+  "verificacion": "10/10",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Perpendicular p desde A a P; su intersección con P (plano proyectante auxiliar) es M",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Giro de eje vertical por A hasta dejar AM frontal",
+    "img": "paso_2.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_2.svg"
+ },
+ {
+  "id": "ejemplo_04",
+  "titulo": "Perpendicularidad y paralelismo",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "Dado el plano P por sus trazas, el punto A(55; 30; 35) y el punto B(150; 35; 15), se pide: 1) la recta p perpendicular a P por A y su punto de intersección I con P; 2) las trazas del plano Q paralelo a P por B; 3) la distancia entre P y Q; 4) los ángulos que forma P con los planos de proyección.",
+  "resumen": "1) la recta p perpendicular a P por A y su punto de intersección I con P; 2) las trazas del plano Q paralelo a P por B; 3) la distancia entre P y Q; 4) los ángulos que forma P con los planos de proyección.",
+  "temas": [
+   "Intersecciones",
+   "Planos"
+  ],
+  "resultados": [
+   "p: traza horizontal H(85; -30; 0), traza vertical V(70; 0; 17,5)",
+   "I(66,14; 7,73; 22,01)",
+   "Q: 6x − 12y − 7z = 375",
+   "  Cortes con los ejes: Q(62,5; -31,25; -53,57)",
+   "d(P, Q) ≈ 14,87 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: E(144,10; 46,79; 21,88) – B(150; 35; 15)",
+   "∠(P, PH) = 62,45°",
+   "∠(P, PV) = 37,53°"
+  ],
+  "verificacion": "15/15",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Sus proyecciones son perpendiculares a las trazas homónimas de P",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Interseccion recta plano",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Trazas paralelas a las de P",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Distancia planos paralelos",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Angulo planos",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Angulo planos",
+    "img": "paso_6.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_6.svg"
+ },
+ {
+  "id": "ejemplo_05",
+  "titulo": "Verdadera magnitud de un triángulo por abatimiento",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "Dado el triángulo ABC, con A(40; 10; 10), B(110; 30; 5) y C(80; 10; 45), se pide: 1) las trazas del plano P que lo contiene; 2) su verdadera magnitud abatiendo P sobre el plano horizontal de proyección; 3) la verdadera magnitud del lado BC mediante un giro de eje vertical.",
+  "resumen": "1) las trazas del plano P que lo contiene; 2) su verdadera magnitud abatiendo P sobre el plano horizontal de proyección; 3) la verdadera magnitud del lado BC mediante un giro de eje vertical.",
+  "temas": [
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "P: 14x − 53y − 16z = -130",
+   "  Cortes con los ejes: P(-9,29; 2,45; 8,12)",
+   "Verdadera magnitud de T (abatido): lados AB = 5√213 ≈ 72,97, BC = 10√29 ≈ 53,85, CA = 5√113 ≈ 53,15 mm",
+   "Área de T = 25√3261 ≈ 1427,63 mm²",
+   "VM(CB) = 10√29 ≈ 53,85 mm, por giro de eje vertical por C (se ve en la proyección vertical: c–b1')",
+   "Ángulo de CB con el PH: 47,97°"
+  ],
+  "verificacion": "17/17",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Plano del poligono",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Charnela: traza horizontal de P",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Abatir poligono",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Giro de eje vertical por C hasta dejar CB frontal",
+    "img": "paso_4.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_4.svg"
+ },
+ {
+  "id": "ejemplo_06",
+  "titulo": "Cambio de plano: plano proyectante",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "Dado el plano P por sus trazas y el punto A(90; 30; 20), mediante un cambio de plano vertical con la nueva línea de tierra perpendicular a la traza horizontal de P, se pide: 1) la nueva traza vertical de P (P queda proyectante); 2) la nueva proyección de A; 3) el ángulo de P con el plano horizontal, que se ve en verdadera magnitud entre la nueva traza y LT1.",
+  "resumen": "1) la nueva traza vertical de P (P queda proyectante); 2) la nueva proyección de A; 3) el ángulo de P con el plano horizontal, que se ve en verdadera magnitud entre la nueva traza y LT1.",
+  "temas": [
+   "Cambios de plano"
+  ],
+  "resultados": [
+   "Nueva traza de P con el plano de cambio",
+   "A en el sistema nuevo: alejamiento 44,72, cota 20",
+   "∠(P, PH) = 61,78°"
+  ],
+  "verificacion": "8/8",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "LT1 perpendicular a la traza horizontal de P",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Proyectar en cambio",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Proyectar en cambio",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Angulo planos",
+    "img": "paso_4.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_4.svg"
+ },
+ {
+  "id": "ejemplo_07",
+  "titulo": "Prisma de base cuadrada y sección por Q",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "1) Dadas la arista básica de un prisma de base cuadrada “A-B” contenida en el plano “P”, el punto “B” y la traza horizontal de dicho plano se pide:\nA) Hallar las proyecciones del prisma, sabiendo que su altura es de 63mm.\nB) Calcular la sección y VM que origina el plano “Q” con dicho prisma.",
+  "resumen": "A) Hallar las proyecciones del prisma, sabiendo que su altura es de 63mm.\nB) Calcular la sección y VM que origina el plano “Q” con dicho prisma.",
+  "temas": [
+   "Poliedros",
+   "Secciones",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "Prisma ABCDEFGH:",
+   "  A(82,5; 37,5; 0)",
+   "  B(59,5; 25; 27)",
+   "  C(85,68; 0,29; 37,86)",
+   "  D(108,68; 12,79; 10,86)",
+   "  E(106,18; 80,12; 39,90)",
+   "  F(83,18; 67,62; 66,90)",
+   "  G(109,36; 42,90; 77,76)",
+   "  H(132,36; 55,40; 50,76)",
+   "Sección por Q: 1(93,93; 58,07; 19,26), 2(73,34; 49,91; 50,32), 3(98,78; 23,86; 59,93), 4(119,36; 32,01; 28,86)",
+   "Verdadera magnitud de S (abatido): lados 1-2 ≈ 38,15, 2-3 ≈ 37,66, 3-4 ≈ 38,15, 4-1 ≈ 37,66 mm",
+   "Área de S ≈ 1436,64 mm²"
+  ],
+  "verificacion": "39/39",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Base cuadrada en P: se abate P sobre el PH, se construye el cuadrado A-B₀-C₀-D₀ en VM y se desabate",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Aristas laterales perpendiculares a P (proyecciones perpendiculares a sus trazas) de 63 mm en VM",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Cada arista lateral con su plano proyectante horizontal cortado por Q",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Abatir plano",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la sección abatiendo Q sobre el PH",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_5.svg"
+ },
+ {
+  "id": "ejemplo_08",
+  "titulo": "PEvAU Andalucía 2020-21 · Problema 1",
+  "origen": "Enunciado de examen con datos de ejemplo",
+  "enunciado": "PROBLEMA 1: SISTEMA DIÉDRICO. Dadas las proyecciones de la recta R y del lado AB del cuadrado ABCD, se pide:\n1. Dibujar las trazas del plano P, paralelo a la línea de tierra, que contiene al segmento AB.\n2. Trazar las proyecciones del cuadrado ABCD contenido en P y en el primer diedro de proyección.\n3. Hallar las proyecciones del hexaedro regular ABCDEFGH contenido en el primer diedro de proyección.\n4. Determinar las proyecciones de la sección que origina en el poliedro el plano horizontal Q que contiene a R.\n5. Indicar la verdadera magnitud de la diagonal de cara del cubo.",
+  "resumen": "1. Dibujar las trazas del plano P, paralelo a la línea de tierra, que contiene al segmento AB.\n2. Trazar las proyecciones del cuadrado ABCD contenido en P y en el primer diedro de proyección.\n3. Hallar las proyecciones del hexaedro regular ABCDEFGH contenido en el primer diedro de proyección.\n4. Determinar las proyecciones de la sección que origina en el poliedro el plano horizontal Q que contiene a R.\n5. Indicar la verdadera magnitud de la diagonal de cara del cubo.",
+  "temas": [
+   "Planos",
+   "Poliedros",
+   "Secciones"
+  ],
+  "resultados": [
+   "P: y + z = 50",
+   "  Cortes con los ejes: P(∞; 50; 50)",
+   "Hexaedro ABCDEFGH:",
+   "  A(45; 40; 10)",
+   "  B(80; 25; 25)",
+   "  C(58,79; 0,25; 49,75)",
+   "  D(23,79; 15,25; 34,75)",
+   "  E(45; 68,94; 38,94)",
+   "  F(80; 53,94; 53,94)",
+   "  G(58,79; 29,19; 78,69)",
+   "  H(23,79; 44,19; 63,69)",
+   "Q: z = 45",
+   "  Cortes con los ejes: Q(∞; ∞; 45)",
+   "Sección por Q: 1(59,14; 62,88; 45), 2(80; 45; 45), 3(62,86; 5; 45), 4(47,71; 5; 45), 5(23,79; 25,50; 45), 6(39,81; 62,88; 45)",
+   "d(A, C) = 5√134 ≈ 57,88 mm (verdadera magnitud, calculada)",
+   "Segmento que la mide: A(45; 40; 10) – C(58,79; 0,25; 49,75)"
+  ],
+  "verificacion": "27/27",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Apartado 1: plano paralelo a la LT que contiene a AB",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Apartado 2: cuadrado en P (abatimiento de P sobre el PH)",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Apartado 3: aristas perpendiculares a P de longitud igual al lado",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Plano horizontal que contiene a R",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Apartado 4: sección por Q",
+    "img": "paso_5.svg"
+   },
+   {
+    "texto": "Apartado 5: VM de la diagonal de cara AC",
+    "img": "paso_6.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_6.svg"
+ },
+ {
+  "id": "ejemplo_09",
+  "titulo": "Tronco de cono y plano vertical α",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "A2.- Determinar la sección que el plano vertical α produce en el tronco de cono de revolución dado.",
+  "resumen": "A2.- Determinar la sección que el plano vertical α produce en el tronco de cono de revolución dado.",
+  "temas": [
+   "Secciones",
+   "Verdadera magnitud"
+  ],
+  "resultados": [
+   "Sección de T por α: curva y tramo recto en la base y la cara superior; cotas de 0,0 a 25,6 mm",
+   "Verdadera magnitud de la sección (abatida): 34,9 × 34,7 mm, área ≈ 658 mm²"
+  ],
+  "verificacion": "8/8",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Sección del tronco de cono por el plano vertical α",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Abatimiento de α sobre el PH, charnela α1",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Verdadera magnitud de la sección",
+    "img": "paso_3.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_3.svg"
+ },
+ {
+  "id": "ejemplo_10",
+  "titulo": "Opción A: pirámide hexagonal de diagonal AB",
+  "origen": "Ejercicio de práctica",
+  "enunciado": "OPCIÓN A\nPROBLEMA: SISTEMA DIÉDRICO.\n\nDadas las proyecciones del segmento de perfil AB, se pide:\n1. Determinar las trazas del plano P, sabiendo que AB pertenece a una de sus rectas de máxima pendiente.\n2. Representar las proyecciones del hexágono regular de diagonal AB, contenido en P.\n3. Dibujar las proyecciones de la pirámide regular de base el polígono obtenido y altura 60 mm, situada en el primer diedro.",
+  "resumen": "1. Determinar las trazas del plano P, sabiendo que AB pertenece a una de sus rectas de máxima pendiente.\n2. Representar las proyecciones del hexágono regular de diagonal AB, contenido en P.\n3. Dibujar las proyecciones de la pirámide regular de base el polígono obtenido y altura 60 mm, situada en el primer diedro.",
+  "temas": [
+   "Planos",
+   "Poliedros"
+  ],
+  "resultados": [
+   "P: 195y + 196z = 22951/2",
+   "  Cortes con los ejes: P(∞; 58,85; 58,55)",
+   "Polígono base: ACDBEF",
+   "Piramide ACDBEFV:",
+   "  A(44,1; 10,1; 48,5)",
+   "  C(68,04; 19,9; 38,75)",
+   "  D(68,04; 39,5; 19,25)",
+   "  B(44,1; 49,3; 9,5)",
+   "  E(20,16; 39,5; 19,25)",
+   "  F(20,16; 19,9; 38,75)",
+   "  V(44,1; 72,02; 71,53)",
+   "Trazas de P (paralelas a la LT): P con alejamiento 58,85, P' con cota 58,55"
+  ],
+  "verificacion": "18/18",
+  "pasos": [
+   {
+    "texto": "Datos del enunciado",
+    "img": "paso_0.svg"
+   },
+   {
+    "texto": "Recta del segmento AB",
+    "img": "paso_1.svg"
+   },
+   {
+    "texto": "Plano del que rAB es recta de máxima pendiente: trazas por las de rAB, la horizontal perpendicular a la planta de la recta",
+    "img": "paso_2.svg"
+   },
+   {
+    "texto": "Hexagono regular de diagonal AB en P: se abate P, se construye en verdadera magnitud con centro en el punto medio de la diagonal y se desabate",
+    "img": "paso_3.svg"
+   },
+   {
+    "texto": "Piramide sobre la base base con altura 60 mm (aristas perpendiculares al plano de la base)",
+    "img": "paso_4.svg"
+   },
+   {
+    "texto": "Trazas del plano P",
+    "img": "paso_5.svg"
+   }
+  ],
+  "examen": null,
+  "miniatura": "paso_5.svg"
+ }
+]

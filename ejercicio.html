@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ejercicio resuelto · Diédrico</title><link rel="icon" href="icono.svg"><link rel="stylesheet" href="estilo.css?v=f36d1e2b"></head><body>
+<header class="barra"><div class="ancho"><a class="marca" href="index.html">Diédrico</a><nav><a href="index.html#ejercicios">Ejercicios</a><a href="foto.html">Con una foto</a><a href="resolver.html">Escribir enunciado</a></nav></div></header>
+<main>
+<section class="portada"><div class="ancho">
+  <div class="intro"><div><h1 id="titulo">Cargando…</h1><p id="origen" class="nota"></p></div><div class="acciones" id="descargas"></div></div>
+  <div id="sol"></div>
+</div></section>
+<section id="examen" hidden style="padding-top:0"><div class="ancho"><h2 style="margin-bottom:18px">La hoja del examen</h2><div class="papel suelta"><img alt="Página original del examen"></div></div></section>
+</main>
+<script type="module">
+import { montar } from './solucion.js?v=f36d1e2b';
+import { catalogo, deFicha } from './comun.js?v=f36d1e2b';
+const $ = i => document.getElementById(i), id = new URLSearchParams(location.search).get('id');
+const f = (await catalogo()).find(x => x.id === id);
+if (!f) {
+  $('titulo').textContent = 'Este ejercicio no existe';
+  $('descargas').innerHTML = '<a class="boton" href="index.html#ejercicios">Ver todos los ejercicios</a>';
+} else {
+  const r = `ejercicios/${f.id}/`;
+  document.title = f.titulo + ' · Diédrico';
+  $('titulo').textContent = f.titulo;
+  $('origen').textContent = f.origen;
+  $('descargas').innerHTML = `<a class="boton" href="${r}solucion.pdf" download="${f.id}.pdf">Descargar PDF</a><a class="boton" href="${r}solucion.dxf" download="${f.id}.dxf">Descargar DXF</a>`;
+  if (f.examen) { $('examen').hidden = false; $('examen').querySelector('img').src = r + f.examen; }
+  montar($('sol'), { ...deFicha(f), titulo: 'Enunciado' });
+}
+</script></body></html>

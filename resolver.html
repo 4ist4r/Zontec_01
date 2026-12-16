@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resolver un enunciado · Diédrico</title><link rel="icon" href="icono.svg"><link rel="stylesheet" href="estilo.css?v=f36d1e2b"></head><body>
+<header class="barra"><div class="ancho"><a class="marca" href="index.html">Diédrico</a><nav><a href="index.html#ejercicios">Ejercicios</a><a href="foto.html">Con una foto</a><a href="resolver.html">Escribir enunciado</a></nav></div></header>
+<main><section class="portada"><div class="ancho escribir">
+  <h1>Escribir el enunciado</h1>
+  <p>Escribe el enunciado con las coordenadas de los datos, en milímetros. Los puntos van como A(abscisa, alejamiento, cota). Los planos, como P(abscisa, alejamiento, cota) de sus cortes con la LT y con los ejes de alejamiento y de cota.</p>
+  <label for="texto">Enunciado</label>
+  <textarea id="texto" spellcheck="false"></textarea>
+  <div class="ejemplos" role="group" aria-label="Enunciados de ejemplo"></div>
+  <div class="acciones"><button class="boton principal" id="ir">Resolver</button></div>
+  <p class="estado" id="estado" role="status"></p>
+  <div id="aviso"></div>
+  <div id="sol"></div>
+  <div class="acciones" id="bajar" hidden><button class="boton" data-f="pdf">Descargar PDF</button><button class="boton" data-f="dxf">Descargar DXF</button></div>
+</div></section></main>
+<script type="module">
+import { $, pedir, mostrar, avisar, limpiar, estado } from './cliente.js?v=f36d1e2b';
+import { esc } from './solucion.js?v=f36d1e2b';
+const EJ = {"Distancia de un punto a un plano": "Hallar la distancia del punto A(40, 50, 30) al plano P(120, 60, 70).", "Perpendicular a un plano y su pie": "Dados el plano P(110, 50, 60) y el punto A(30, 40, 50), trazar por A la recta perpendicular al plano P y hallar su pie.", "Intersección de dos planos": "Dados los planos P(120, 60, 50) y Q(30, -70, 40), hallar la recta i intersección de ambos planos.", "Verdadera magnitud de un triángulo": "Dados los puntos A(20, 10, 20), B(60, 40, 10) y C(45, 20, 50), hallar la verdadera magnitud del triángulo ABC.", "Ángulo entre recta y plano": "Dados el plano P(110, 60, 50) y la recta r que pasa por A(20, 10, 15) y B(70, 40, 55), hallar el ángulo que forma la recta r con el plano P.", "Prisma y sección con su verdadera magnitud": "Dibujar un prisma recto de base el cuadrado ABCD de lado AB, contenido en el plano horizontal H de cota 0, siendo A(40, 20, 0) y B(80, 20, 0), y altura 70 mm. Hallar la sección que produce el plano Q(170, 90, 60) en el prisma y su verdadera magnitud.", "Pirámide sobre hexágono (segmento de perfil)": "Dadas las proyecciones del segmento de perfil AB, siendo A(60, 10, 50) y B(60, 50, 10), se pide: 1. Determinar las trazas del plano P, sabiendo que AB pertenece a una de sus rectas de máxima pendiente. 2. Representar las proyecciones del hexágono regular de diagonal AB, contenido en P. 3. Dibujar las proyecciones de la pirámide regular de base el polígono obtenido y altura 60 mm, situada en el primer diedro."};
+const ejemplos = document.querySelector('.ejemplos');
+ejemplos.innerHTML = Object.keys(EJ).map(k => `<button>${esc(k)}</button>`).join('');
+ejemplos.onclick = e => { const b = e.target.closest('button'); if (b) { $('texto').value = EJ[b.textContent]; $('texto').focus(); } };
+$('texto').value = Object.values(EJ)[0] ?? '';
+$('ir').onclick = async () => {
+  const texto = $('texto').value.trim();
+  if (!texto) { $('texto').focus(); return; }
+  $('ir').disabled = true;
+  limpiar();
+  estado('Resolviendo y comprobando…');
+  try {
+    const r = await pedir('resolver', texto);
+    estado('');
+    mostrar(r, 'Comprueba que están las coordenadas de todos los datos, o parte de uno de los ejemplos. Si los datos están dibujados, usa una <a href="foto.html">foto de la lámina</a>.');
+  } catch (e) { estado(''); avisar('No se puede resolver con estos datos.', `<span>${esc(e.message)}</span>`); }
+  $('ir').disabled = false;
+};
+</script></body></html>

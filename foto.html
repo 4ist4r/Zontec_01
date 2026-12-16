@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resolver con una foto · Diédrico</title><link rel="icon" href="icono.svg"><link rel="stylesheet" href="estilo.css?v=f36d1e2b"></head><body>
+<header class="barra"><div class="ancho"><a class="marca" href="index.html">Diédrico</a><nav><a href="index.html#ejercicios">Ejercicios</a><a href="foto.html">Con una foto</a><a href="resolver.html">Escribir enunciado</a></nav></div></header>
+<main><section class="portada"><div class="ancho escribir">
+  <h1>Resolver con una foto</h1>
+  <p>Haz una foto de la lámina con la hoja entera, de frente y con buena luz. No hace falta escribir coordenadas: los datos se miden sobre el dibujo.</p>
+  <div class="acciones"><label class="boton principal" for="archivo" id="elegir">Hacer o elegir una foto</label><input type="file" id="archivo" accept="image/*" class="oculto"></div>
+  <p class="estado" id="estado" role="status"></p>
+
+  <div id="mesa" hidden>
+    <div class="hoja">
+      <div class="herramientas"><button class="boton" id="ampliar" aria-pressed="false">Ampliar</button><button class="boton" id="girar">Girar</button><button class="boton" id="ajustar">Ajustar hoja</button></div>
+      <p class="ahora" id="ahora" role="status"></p>
+      <div class="ventana"><div class="lienzo" id="lienzo"><img id="imagen" alt="Tu lámina, enderezada"><svg id="capa"></svg></div></div>
+    </div>
+    <div class="panel">
+      <label for="texto">1. Enunciado</label>
+      <p class="nota" id="notatexto">Escríbelo o pégalo tal como está en la lámina.</p>
+      <textarea id="texto" spellcheck="false" placeholder="Dadas las trazas del plano P y las proyecciones del punto O, se pide: 1. …"></textarea>
+      <div id="bloque" hidden>
+        <h2 class="chico">2. Comprueba los datos</h2>
+        <p class="nota" id="notadatos"></p>
+        <div class="elementos" id="elementos"></div>
+        <details class="anadir"><summary>Falta algún dato</summary><div class="fila">
+          <input id="nombre" maxlength="2" aria-label="Nombre" placeholder="A">
+          <select id="clase" aria-label="Qué es"><option value="punto.h">Proyección horizontal de un punto</option><option value="punto.v">Proyección vertical de un punto</option><option value="plano.h">Traza horizontal de un plano</option><option value="plano.v">Traza vertical de un plano</option><option value="recta.h">Proyección horizontal de una recta</option><option value="recta.v">Proyección vertical de una recta</option></select>
+          <button class="boton" id="sumar">Añadir</button></div></details>
+        <div class="acciones"><button class="boton principal" id="ir">Resolver</button></div>
+      </div>
+    </div>
+  </div>
+  <div id="aviso"></div>
+  <div id="sol"></div>
+  <div class="acciones" id="bajar" hidden><button class="boton" data-f="pdf">Descargar PDF</button><button class="boton" data-f="dxf">Descargar DXF</button></div>
+</div></section></main>
+<script type="module" src="foto.js?v=f36d1e2b"></script></body></html>

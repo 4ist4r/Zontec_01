@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diédrico: láminas resueltas paso a paso</title>
+<meta name="description" content="Ejercicios de sistema diédrico de la PEvAU de Andalucía resueltos paso a paso. Gratis y sin registro.">
+<link rel="icon" href="icono.svg"><link rel="stylesheet" href="estilo.css?v=f36d1e2b"></head><body>
+<header class="barra"><div class="ancho"><a class="marca" href="index.html">Diédrico</a><nav><a href="index.html#ejercicios">Ejercicios</a><a href="foto.html">Con una foto</a><a href="resolver.html">Escribir enunciado</a></nav></div></header>
+<main>
+<section class="portada"><div class="ancho">
+  <div class="intro">
+    <div><h1>Sistema diédrico resuelto paso a paso</h1></div>
+    <div><p>Haz una foto de la lámina y mira cómo se construye la solución, o repasa exámenes ya resueltos. Es gratis y no hay que registrarse.</p>
+    <div class="acciones"><a class="boton principal" href="foto.html">Resolver con una foto</a><a class="boton" href="resolver.html">Escribir el enunciado</a></div></div>
+  </div>
+  <div id="muestra"></div>
+</div></section>
+<div class="ancho"><hr class="lt"></div>
+<section id="ejercicios"><div class="ancho"><h2>Ejercicios resueltos</h2>
+  <div class="filtros" role="group" aria-label="Filtrar por tema"></div><div class="rejilla"></div></div></section>
+<div class="ancho"><hr class="lt"></div>
+<section id="alcance"><div class="ancho"><h2>Qué sabe resolver y qué no</h2>
+  <p style="margin-top:12px">Cada solución se comprueba numéricamente antes de enseñarla. Si Diédrico no entiende una parte del enunciado, te dice cuál es y no se inventa el resto.</p>
+  <div class="dos">
+    <div><h3>Ya funciona</h3><ul><li>Láminas en foto, con los datos solo dibujados</li><li>Trazas de rectas y planos</li><li>Intersecciones, paralelismo y perpendicularidad</li><li>Distancias, ángulos y verdaderas magnitudes</li><li>Polígonos regulares contenidos en un plano</li><li>Prismas, pirámides, cubo, tetraedro, cono, cilindro y esfera</li><li>Secciones planas, su verdadera magnitud y rectas que cortan a un sólido</li></ul></div>
+    <div><h3>Todavía no</h3><ul><li>Leer enunciados escritos a mano: hay que copiarlos</li><li>Simetrías, lugares geométricos y sólidos oblicuos</li><li>Muchos exámenes con condiciones que no conoce: resuelve los 18 de la PEvAU de 2023 a 2025, pero de 12 anteriores solo 1 entero. Estamos en ello</li></ul></div>
+  </div>
+</div></section>
+</main>
+<script type="module">
+import { montar } from './solucion.js?v=f36d1e2b';
+import { catalogo, ficha, deFicha } from './comun.js?v=f36d1e2b';
+const todas = await catalogo();
+const rejilla = document.querySelector('.rejilla'), filtros = document.querySelector('.filtros');
+const temas = ['Todos', ...new Set(todas.flatMap(f => f.temas))];
+const pintar = t => {
+  rejilla.innerHTML = todas.filter(f => t === 'Todos' || f.temas.includes(t)).map(ficha).join('');
+  filtros.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.textContent === t));
+};
+filtros.innerHTML = temas.map(t => `<button>${t}</button>`).join('');
+filtros.onclick = e => { const b = e.target.closest('button'); if (b) pintar(b.textContent); };
+pintar('Todos');
+montar(document.getElementById('muestra'), deFicha(todas.find(f => f.id === '2025_suplente2_A') ?? todas[0]));
+</script></body></html>
